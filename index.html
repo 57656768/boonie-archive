@@ -1,0 +1,184 @@
+<!doctype html><html lang="zh-CN" data-theme="workbuddy" data-mindx-theme-root=""><head><meta property="og:type" content="website"><meta property="og:site_name" content="WorkBuddy"><meta property="og:title" content="index"><meta property="og:description" content="WorkBuddy 资料库"><meta property="og:image" content="https://docs.gtimg.com/mindx/icon/wb-file-html-solid.png"><meta property="og:url" content="https://www.workbuddy.cn/space/d/bQEp4jwO5HVT9fCTn3ORZj"><script id="mindx-initial-node-info" type="application/json">{"nodeId":"bQEp4jwO5HVT9fCTn3ORZj","nodeKind":"web","ext":""}</script><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>index</title><script>window.__globalReleaseVersion="20261215-1924-mindx-release-20261215-5391a0a31",window.__BUILD_INFO__={buildTime:"2026/12/15 19:24:48",gitBranch:"release/20261215",gitCommit:"5391a0a31",gitCommitTime:"2026/12/15 19:16:41"},window.__mindxEdition="chinese"</script><script data-workbuddy-guest-bootstrap>(()=>{var e=/(?:^|\s)(?:WorkBuddy(?:selfhost\d*|[-_]?ai|-custom)?\/[^\s]+|CodeBuddy(?:\/[^\s]+)?)(?=\s|$)/i,o=/(?:^|\s)Electron\/[\d.]+(?=\s|$)/i;(function(t){var n,d;if(n=t.hostWindow.navigator.userAgent,d=t.hostWindow.__mindxEdition,"string"==typeof n&&e.test(n)||"CloudHosted"===d&&"string"==typeof n&&o.test(n))return!0;if(t.hostWindow===t.parentWindow)return!1;let{pathname:r,historyState:i}=t;if("/space/extension-preview"===r||"/space/common-preview"===r||"/space/channel-library"===r)return!0;if(!i||"object"!=typeof i||Array.isArray(i)||!("usr"in i))return!1;let w=i.usr;return!!(w&&"object"==typeof w&&!Array.isArray(w)&&1===Object.keys(w).length&&Object.prototype.hasOwnProperty.call(w,"workbuddyRuntimeEntry")&&"workbuddyRuntimeEntry"in w&&"standard-iframe"===w.workbuddyRuntimeEntry)})({hostWindow:window,parentWindow:window.parent,pathname:window.location.pathname,historyState:window.history.state})&&(function(){let e;if(window.__mindxGuestSdkLoadPromise)return window.__mindxGuestSdkLoadPromise;if(window.wbReady)return window.__mindxGuestSdkLoadPromise=window.wbReady,window.__mindxGuestSdkLoadPromise;window.__mindxGuestSdkScriptLoad=new Promise(o=>{e=o});let o=window.performance.now(),t=t=>e({outcome:t,durationMs:Math.round(window.performance.now()-o)}),n="https://www.workbuddy.cn/wb.js";return window.__mindxGuestSdkLoadPromise=new Promise((e,o)=>{let d=window.document.createElement("script");d.src=n,d.async=!0;let r=()=>{d.removeEventListener("load",i),d.removeEventListener("error",w)},i=()=>{r(),t("loaded");let n=window.wbReady;n?n.then(e,o):o(Error("WorkBuddy Guest SDK loaded without exposing window.wbReady"))},w=()=>{r(),t("failed"),o(Error(`Failed to load WorkBuddy Guest SDK from ${n}`))};d.addEventListener("load",i),d.addEventListener("error",w),window.document.head.appendChild(d)}),window.__mindxGuestSdkLoadPromise})().catch(()=>{})})()</script><script async data-workbuddy-office-ready src="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/js/office-ready.7de83d37.js"></script><script data-notification-background>!function(){var t=window,a=t.location,e=new URLSearchParams(a.search);if(("miniprogram"===t.__wxjs_environment||/mobile|android|iphone|ipad|ipod|miniprogram/i.test(navigator.userAgent))&&"app"===e.get("platform")&&/^\/space\/notifications?\/?$/i.test(a.pathname)){var i=t.workbuddyDesktop&&t.workbuddyDesktop.librarySurface,r=i&&"function"==typeof i.getInitialTheme?i.getInitialTheme():void 0;"light"!==r&&"dark"!==r&&(r=e.get("theme")),"light"!==r&&"dark"!==r&&(r=!i&&t.matchMedia&&t.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");var o=document.documentElement;o.classList.toggle("dark","dark"===r),o.setAttribute("data-notification-app-background",r)}}()</script><style>
+      :root[data-standard-boot-theme],
+      :root[data-standard-boot-theme] body,
+      :root[data-standard-boot-theme] #root {
+        background-color: var(--bg-default, #fff);
+      }
+      :root[data-standard-boot-theme="dark"],
+      :root[data-standard-boot-theme="dark"] body,
+      :root[data-standard-boot-theme="dark"] #root {
+        background-color: var(--bg-default, #0f1117);
+      }
+      body {
+        margin: 0;
+      }
+      :root[data-notification-app-background],
+      :root[data-notification-app-background] body,
+      :root[data-notification-app-background] #root {
+        background-color: #f8f8f8;
+      }
+      :root[data-notification-app-background="dark"],
+      :root[data-notification-app-background="dark"] body,
+      :root[data-notification-app-background="dark"] #root,
+      :root.dark[data-notification-app-background="runtime"],
+      :root.dark[data-notification-app-background="runtime"] body,
+      :root.dark[data-notification-app-background="runtime"] #root {
+        background-color: #1a1a1a;
+      }
+      .boot-skeleton {
+        display: flex;
+        justify-content: center;
+        box-sizing: border-box;
+        min-height: 100vh;
+        padding: 64px 56px 48px;
+        background: #fff;
+      }
+      .boot-skeleton__inner {
+        width: min(760px, 100%);
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+      .boot-skeleton__group {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .boot-skeleton__grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px 20px;
+        padding-top: 4px;
+      }
+      .boot-skeleton__row {
+        background: #f1f5f9;
+        border-radius: 4px;
+        animation: boot-skeleton-pulse 1.5s ease-in-out infinite;
+      }
+      @keyframes boot-skeleton-pulse {
+        50% {
+          opacity: 0.5;
+        }
+      }
+      @media (max-width: 768px) {
+        .boot-skeleton {
+          padding: 32px 24px;
+        }
+        .boot-skeleton__grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      .boot-skeleton[data-boot-theme="dark"] {
+        background: #0f1117;
+      }
+      [data-boot-theme="dark"] .boot-skeleton__row {
+        background: rgba(255, 255, 255, 0.06);
+      }
+      .boot-skeleton.boot-notification {
+        --boot-notification-rgb: 0, 0, 0;
+        display: block;
+        padding: 8px 0;
+      }
+      .boot-skeleton.boot-notification-app,
+      .boot-notification-app[data-boot-theme="light"],
+      :root.light .boot-notification-app {
+        background: #f8f8f8;
+      }
+      @media (prefers-color-scheme: dark) {
+        .boot-skeleton.boot-notification-app {
+          background: #1a1a1a;
+          --boot-notification-rgb: 255, 255, 255;
+        }
+      }
+      .boot-notification-app[data-boot-theme="dark"],
+      :root.dark .boot-notification-app {
+        background: #1a1a1a;
+      }
+      .boot-notification__row {
+        display: flex;
+        box-sizing: border-box;
+        height: 74px;
+        padding: 12px 20px;
+        gap: 12px;
+      }
+      .boot-notification__avatar,
+      .boot-notification__line {
+        background: linear-gradient(
+          90deg,
+          rgba(var(--boot-notification-rgb), 0.08) 0%,
+          rgba(var(--boot-notification-rgb), 0.04) 79.9%,
+          rgba(var(--boot-notification-rgb), 0.08) 100%
+        );
+        animation: boot-skeleton-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+      }
+      .boot-notification__avatar {
+        flex-shrink: 0;
+        width: 30px;
+        height: 30px;
+        margin-top: 8px;
+        border-radius: 50%;
+      }
+      .boot-notification__content {
+        display: flex;
+        flex: 1;
+        min-width: 0;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .boot-notification__line {
+        width: 230px;
+        max-width: 100%;
+        height: 20px;
+        border-radius: 8px;
+      }
+      .boot-notification__line + .boot-notification__line {
+        width: 170px;
+        height: 16px;
+      }
+      .boot-skeleton.boot-notification[data-boot-theme="light"] {
+        --boot-notification-rgb: 0, 0, 0;
+      }
+      .boot-skeleton.boot-notification[data-boot-theme="dark"] {
+        --boot-notification-rgb: 255, 255, 255;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-skeleton__row,
+        .boot-notification__avatar,
+        .boot-notification__line {
+          animation: none;
+        }
+      }
+    </style><link href="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/favicon.svg" rel="icon"><script defer src="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/js/82382.ed91d668.js"></script><script defer src="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/js/12986.e5a63485.js"></script><script defer src="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/js/main.f295a8b1.js"></script><script defer src="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/js/pc-tokens.400ff4ea.js"></script><link href="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/css/12986.220c28d6.css" rel="stylesheet"><link href="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/css/main.7cb400a2.css" rel="stylesheet"><link href="https://static.workbuddy.cn/web/library/5391a0a31c3b383696ca54c55dc312259e8348bf/cnb-414-1k9sn3gmd/css/pc-tokens.f7aa4874.css" rel="stylesheet"></head><body class="mindx-web-root"><div id="root">
+      <div id="layout-root">
+        <div class="boot-skeleton" role="status" aria-live="polite" aria-label="正在加载">
+          <div class="boot-skeleton__inner">
+            <div class="boot-skeleton__group">
+              <div class="boot-skeleton__row" style="width: 48%; height: 34px"></div>
+              <div class="boot-skeleton__row" style="width: 32%; height: 14px"></div>
+            </div>
+            <div class="boot-skeleton__group">
+              <div class="boot-skeleton__row" style="width: 100%; height: 16px"></div>
+              <div class="boot-skeleton__row" style="width: 92%; height: 16px"></div>
+              <div class="boot-skeleton__row" style="width: 76%; height: 16px"></div>
+            </div>
+            <div class="boot-skeleton__group">
+              <div class="boot-skeleton__row" style="width: 96%; height: 16px"></div>
+              <div class="boot-skeleton__row" style="width: 88%; height: 16px"></div>
+              <div class="boot-skeleton__row" style="width: 68%; height: 16px"></div>
+            </div>
+            <div class="boot-skeleton__grid">
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+              <div class="boot-skeleton__row" style="height: 18px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="node-content-wrap" class="node-content-wrap"></div>
+    </div>
+    <script data-notification-boot>!function(){var t=window,e=document,i=e.documentElement,a="#layout-root>.boot-skeleton,#root>.boot-skeleton",o="data-boot-theme",n="data-standard-boot-theme",r="data-notification-app-background";function s(t){return"light"===t||"dark"===t}function d(t){var e=t&&"function"==typeof t.getInitialTheme&&t.getInitialTheme();return s(e)?e:void 0}"function"==typeof t.__disposeMindxHtmlBootTheme&&t.__disposeMindxHtmlBootTheme(),t.__mindxLatestSurfaceState=void 0,t.__mindxHostThemeActive=!1;var c=e.querySelector(a);if(c){var u=t.location,b=u.pathname,f=t.history.state,l=f&&"object"==typeof f&&!Array.isArray(f)&&f.usr,m=l&&"object"==typeof l&&!Array.isArray(l)&&Object.keys(l),h=m&&1===m.length&&"workbuddyRuntimeEntry"===m[0]&&"standard-iframe"===l.workbuddyRuntimeEntry,p=t.workbuddyDesktop&&t.workbuddyDesktop.librarySurface,v=p&&"function"==typeof p.onThemeChange?p.onThemeChange(function(e){s(e)&&(t.__mindxLatestSurfaceState={surface:p,theme:e,snapshotAtPush:d(p)},w(e))}):null,_=null;"function"==typeof MutationObserver&&i&&(_=new MutationObserver(function(){if(!t.__mindxHostThemeActive){var e=t.__mindxLatestSurfaceState,a=p&&e&&e.surface===p&&s(e.theme)&&e.theme||d(p);if(a)return w(a);if(i.getAttribute("data-wb-skin"))return w("light");var o=i.getAttribute("data-wb-theme");s(o)&&w(o)}})).observe(i,{attributes:!0,attributeFilter:["data-wb-theme","data-wb-skin"]}),t.__disposeMindxHtmlBootTheme=function(){"function"==typeof v&&(v(),v=null),_&&(_.disconnect(),_=null)};var g=new URLSearchParams(u.search),y=i.getAttribute("data-wb-theme"),A=d(p)||(i.getAttribute("data-wb-skin")?"light":y);if(s(A)||(A=g.get("theme")),s(A)||(A=p?"light":void 0),t.parent!==t&&("/space/extension-preview"===b||"/space/common-preview"===b||"/space/channel-library"===b||h)){var k="dark"===A?"dark":"light";i.setAttribute(n,k),i.classList.toggle("dark","dark"===k),"1"===g.get("wbOffice")&&i.setAttribute("data-wb-office-boot",""),p||t.__mindxIsOfficeWindow||i.hasAttribute("data-wb-office-boot")?c.setAttribute(o,k):c.remove();return}!A&&t.parent===t&&i.classList.contains("dark")&&(A="dark"),A&&(c.setAttribute(o,A),p&&i.classList.toggle("dark","dark"===A)),/^\/space\/notifications?\/?$/i.test(b)&&("miniprogram"===t.__wxjs_environment||/mobile|android|iphone|ipad|ipod|miniprogram/i.test(navigator.userAgent))&&(c.classList.add("boot-notification"),"app"===g.get("platform")&&c.classList.add("boot-notification-app"),c.setAttribute("aria-label","正在加载内容"),c.innerHTML=Array(9).join('<div class="boot-notification__row" aria-hidden="true"><div class="boot-notification__avatar"></div><div class="boot-notification__content"><div class="boot-notification__line"></div><div class="boot-notification__line"></div></div></div>'),e.body.classList.add("boot-notification-page"))}function w(d){if(!t.__mindxHostThemeActive&&s(d)){var c=e.querySelector(a);c&&c.setAttribute(o,d),i.hasAttribute(n)&&i.setAttribute(n,d),i.hasAttribute(r)&&"runtime"!==i.getAttribute(r)&&i.setAttribute(r,d),i.classList.toggle("dark","dark"===d)}}}()</script><script id="mindx-bootstrap">window.__mindxBootMono=performance.now();window.mindx=JSON.parse("{\"version\":1,\"initialNode\":{\"nodeId\":\"bQEp4jwO5HVT9fCTn3ORZj\",\"nodeKind\":\"web\",\"ext\":\"\"},\"ssr\":{\"pathname\":\"/space/d/bQEp4jwO5HVT9fCTn3ORZj\",\"status\":\"fallback\",\"bootstrapHydrated\":true,\"serverTimings\":{\"nodeInfoMs\":17,\"accountMs\":24,\"openMs\":111,\"breadcrumbMs\":32,\"totalMs\":111,\"earlyFlushMs\":17}},\"account\":{\"authState\":\"authenticated\",\"session\":{\"uid\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"nickname\":\"YOLO\",\"avatarUrl\":\"https://workbuddy-bga-1258344699.cos.ap-beijing.myqcloud.com/attachments/1b5d50bd-7831-4215-8373-0dda7215ae8a/1796956992_090194c2/wechat_avatar.jpg?q-sign-algorithm=sha1\u0026q-ak=AKID6A1d7VrU8gw1tYzKapy22sb7RZUQAfut\u0026q-sign-time=1797343268%3B1797948068\u0026q-key-time=1797343268%3B1797948068\u0026q-header-list=host\u0026q-url-param-list=\u0026q-signature=7a0ab43a18e9de17238824d9743e0fc5281f6433\",\"uin\":\"330152624804\",\"type\":\"personal\",\"lastLogin\":true,\"isCreator\":false,\"isAdmin\":false,\"pluginEnabled\":true,\"deployStatus\":{\"statusCode\":0,\"statusMsg\":\"\",\"detailMsg\":\"\"},\"accountType\":\"\",\"sso\":{\"domain\":\"\",\"domainModifiedTimes\":0},\"idp\":\"\",\"areaInfoComplete\":false,\"oneidAccountId\":\"\",\"uniqueUserId\":\"personal_1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"isCurrentOneIdEnterprise\":false,\"isCurrentOneIdPersonal\":false,\"isFirstLogin\":false,\"loginMethod\":\"wechat\",\"wecomStatus\":\"non_wecom\",\"phoneNumber\":\"198****3020\",\"wechatOpenId\":\"ogMt_6MQ1Y2g1bHQujoSvFnZcIZs\",\"mpOpenId\":\"oKK9J160vgXikrNWcr40wBkpcfck\",\"logOutEnable\":false,\"rawUid\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"hasAmbiguousUid\":false}},\"node\":{\"openStatus\":\"ok\",\"spaceId\":\"ndjzBz9dRefAK47LK7jgLX\",\"nodeId\":\"bQEp4jwO5HVT9fCTn3ORZj\",\"path\":[{\"id\":\"ndjzBz9dRefAK47LK7jgLX\",\"table\":\"space\",\"title\":\"\",\"role\":\"owner\",\"isPersonalSpace\":true},{\"id\":\"bQEp4jwO5HVT9fCTn3ORZj\",\"table\":\"block\",\"title\":\"index\",\"kind\":\"web\",\"role\":\"owner\"}],\"rawOpenPayload\":{\"code\":0,\"nodePath\":[{\"role\":\"owner\",\"value\":{\"id\":\"bQEp4jwO5HVT9fCTn3ORZj\",\"version\":2,\"type\":\"node\",\"props\":{\"pageId\":\"bQEp4jwO5HVT9fCTn3ORZj\",\"kind\":\"web\",\"taskInfo\":{\"ownerType\":0},\"title\":[[\"index\"]]},\"children\":[],\"nodes\":[],\"parentId\":\"ndjzBz9dRefAK47LK7jgLX\",\"parentTable\":\"space\",\"spaceId\":\"ndjzBz9dRefAK47LK7jgLX\",\"enabled\":true,\"createdBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"createdAt\":1797340874702,\"updatedBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"updatedAt\":1797340877243,\"table\":\"block\"}}],\"space\":{\"role\":\"owner\",\"value\":{\"enterpriseId\":null,\"id\":\"ndjzBz9dRefAK47LK7jgLX\",\"nodes\":[\"DNhPtTWqTA5qnyA9mcxqgP\",\"bQEp4jwO5HVT9fCTn3ORZj\",\"0YfmOP6CNqDT4KUBbHoPRY\",\"uppEDNhetqcIdF8gTeaeRc\",\"Fsc01k0zWkTMx2goQolrIG\",\"vAqj5QXzMBJ16MQvyQ4rvC\",\"Tjp1d5Y41UnrzXjVoZOVLL\",\"jpPBvoSmcyGv5xGpxIet57\",\"HcrrqboEyIm5ohiZg1bYwO\",\"lklnc38SWdJiee8hOvWajz\",\"Q11PnLBtN9AFC71wiZXy40\",\"wzO8sXq6bnziRNiX3pmel1\",\"NTtiX8qN756G7vYSJ5PZgG\",\"R6PqymQb9la3eUd5PaBwob\",\"yfh769CziONQpYRnsgcY7o\",\"wfmrzh0C65Sap4laSsgoBt\",\"fEiZGSv6UIIejGE0VGYmZj\",\"yWuE47r6hSPZnYZ9EdXtYY\",\"X3fp2gBiGU0thZ1rU4tq75\",\"TFFBZlB2cbqfaZfdMIFzLC\",\"nOv2bTTXADRanbef7u2sNr\",\"bdS2DvonNUR5iMbDtqiyvJ\",\"VBN4N8W2XPk0Zw4wE9Ok9b\",\"oCQDtnX9gJdP84bHhTpbDD\",\"nScjmfKQ9P81kyJI1kKpNw\",\"7o21ClyT5qWLp4ZzwvwMfJ\",\"4XQx8Yn7YyFiIwIQ7UVXKe\",\"vDc83CtvyEewxssVuNt5qW\",\"Ftagy2YcrVRQGTuhtX9jsl\",\"aT1yupZ3HMoKLFZ2hwkeDG\",\"aS2b4NWwrnxbj8uSarmORT\",\"bkmJtDNDmZlfvnSrOroKfR\",\"c6i6TYm8B1OFm59YNNLO94\",\"vh8BulTqWsRINXYQBXVsVb\",\"JmWP19RPwwphesU9nogUnl\",\"8DeFvHzz3ithqeHaTt5rT1\",\"xuKZY7qWMRkVElfZhkhoYH\",\"UargrvCKwDYuIRcPsf1Tbr\",\"4DfTFkXxIqYaZWTH9q7vAx\",\"k6EeFekpdTJHmOYIRMLV21\",\"6u2GDOcDFSWPcaUYik5Tj4\",\"RNcX1jNAtqrXtqISnL0iea\",\"QsLOR2ikSrTR5MoOmwyjEV\",\"iwHvyJhDnlGOCA9XvMa100\",\"FoU7jQI5Hx9TetQzWXETVx\",\"eFbG8OIUkw0xFIEu1Jm5kE\",\"htDvs1TF0UoreS0s0RS6ie\",\"BHoLBZHYtl0OsLyQQaMfbo\",\"4riFq1RToQmOG8TYhBhTWy\",\"gv96MFdPLnQXKQC2FKpuJO\",\"VOLzQ4EwWfCb9mFom6Woul\",\"EtTrPyNfUjDHZGTFDGyHQx\",\"0iwRavyRtnO4Nj0OAHbI4e\",\"N2rpBNdyLqLVW9q1n78SOK\",\"Gp0yyY0MUEWHetXOTU4nkF\",\"zJqTqYVC8iyoAWgdSwrDRp\",\"FpBCzVPiSYuHVVlJJtmwdj\",\"FNYXr60eovDTzXum7h6Xy6\",\"hSVgdefTXRkh2iNVCmM2yt\",\"YgfX7Ot5Pv1QdXxjTw6C7r\",\"6tW2q6OftLQ6LTYDYllGj6\",\"o5puFf5ml9Ss6dbFTSAKWM\",\"KGdTtMrfzhqoxNGNt3xxLB\",\"9cmdsLgY0DstrSKAV4paRo\",\"D3rQKVV33MD6F27rDVfv05\",\"StUCv8SxJytecXNDJOggna\",\"cw4iHg8gxZPfQvs7WuS8qe\",\"drrr2D76HbM2rRZFuIl6Ri\",\"czl6eqdy2hmss0oSRwuXt3\",\"mBmbLK3gRHkiOTfo5DJGOJ\",\"XbB5BbvcnlOa5jDBIVCTv0\",\"DAKfbnxSRAphODqldjjdTn\",\"QEEkFkCIJbc3jO4kTs3XFc\",\"7m4g14HrzqthGcqbZrgbrf\",\"nwkxIgRXMhyXczy3ZDeuKU\",\"qyoNkyVtBweitVjdyFndXr\",\"UVUleXKyaNpsooIgXXFSgx\",\"3UZrqPmBl7VYRwx4lQIYCs\",\"yTIMyXJ63VXRKjvQwY4Ahj\",\"FYtu1R3ZHp3KApRFx5rpP1\",\"l5dEmvvv9TSiUXPWMyFEr4\",\"2r4PEXalgUMsl0ObbHMCC1\",\"VRpBnrMPTu8gc9cz6ccBC5\",\"iFuXOPQwpzep6kq0TrwqLs\",\"QuAZT0TkJEeTytooFpq209\",\"qyoDwmEklmvBMdonXC2JLu\",\"OlxNbDC133gWYlP2PY9Sd5\",\"vMAHvRio2shr1R2UOhPuTF\",\"gUZV0yJhUimqrNksYcBpiA\"],\"permissions\":null,\"props\":{\"title\":\"\"},\"meta\":{\"isPersonal\":true,\"isWorkbuddy\":false},\"version\":90,\"enabled\":true,\"createdBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"createdAt\":1796956994858,\"updatedBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"updatedAt\":1796956994858,\"table\":\"space\"}}},\"rawBreadcrumbPayload\":{\"space\":{\"role\":\"owner\",\"value\":{\"enterpriseId\":null,\"id\":\"ndjzBz9dRefAK47LK7jgLX\",\"nodes\":[\"DNhPtTWqTA5qnyA9mcxqgP\",\"bQEp4jwO5HVT9fCTn3ORZj\",\"0YfmOP6CNqDT4KUBbHoPRY\",\"uppEDNhetqcIdF8gTeaeRc\",\"Fsc01k0zWkTMx2goQolrIG\",\"vAqj5QXzMBJ16MQvyQ4rvC\",\"Tjp1d5Y41UnrzXjVoZOVLL\",\"jpPBvoSmcyGv5xGpxIet57\",\"HcrrqboEyIm5ohiZg1bYwO\",\"lklnc38SWdJiee8hOvWajz\",\"Q11PnLBtN9AFC71wiZXy40\",\"wzO8sXq6bnziRNiX3pmel1\",\"NTtiX8qN756G7vYSJ5PZgG\",\"R6PqymQb9la3eUd5PaBwob\",\"yfh769CziONQpYRnsgcY7o\",\"wfmrzh0C65Sap4laSsgoBt\",\"fEiZGSv6UIIejGE0VGYmZj\",\"yWuE47r6hSPZnYZ9EdXtYY\",\"X3fp2gBiGU0thZ1rU4tq75\",\"TFFBZlB2cbqfaZfdMIFzLC\",\"nOv2bTTXADRanbef7u2sNr\",\"bdS2DvonNUR5iMbDtqiyvJ\",\"VBN4N8W2XPk0Zw4wE9Ok9b\",\"oCQDtnX9gJdP84bHhTpbDD\",\"nScjmfKQ9P81kyJI1kKpNw\",\"7o21ClyT5qWLp4ZzwvwMfJ\",\"4XQx8Yn7YyFiIwIQ7UVXKe\",\"vDc83CtvyEewxssVuNt5qW\",\"Ftagy2YcrVRQGTuhtX9jsl\",\"aT1yupZ3HMoKLFZ2hwkeDG\",\"aS2b4NWwrnxbj8uSarmORT\",\"bkmJtDNDmZlfvnSrOroKfR\",\"c6i6TYm8B1OFm59YNNLO94\",\"vh8BulTqWsRINXYQBXVsVb\",\"JmWP19RPwwphesU9nogUnl\",\"8DeFvHzz3ithqeHaTt5rT1\",\"xuKZY7qWMRkVElfZhkhoYH\",\"UargrvCKwDYuIRcPsf1Tbr\",\"4DfTFkXxIqYaZWTH9q7vAx\",\"k6EeFekpdTJHmOYIRMLV21\",\"6u2GDOcDFSWPcaUYik5Tj4\",\"RNcX1jNAtqrXtqISnL0iea\",\"QsLOR2ikSrTR5MoOmwyjEV\",\"iwHvyJhDnlGOCA9XvMa100\",\"FoU7jQI5Hx9TetQzWXETVx\",\"eFbG8OIUkw0xFIEu1Jm5kE\",\"htDvs1TF0UoreS0s0RS6ie\",\"BHoLBZHYtl0OsLyQQaMfbo\",\"4riFq1RToQmOG8TYhBhTWy\",\"gv96MFdPLnQXKQC2FKpuJO\",\"VOLzQ4EwWfCb9mFom6Woul\",\"EtTrPyNfUjDHZGTFDGyHQx\",\"0iwRavyRtnO4Nj0OAHbI4e\",\"N2rpBNdyLqLVW9q1n78SOK\",\"Gp0yyY0MUEWHetXOTU4nkF\",\"zJqTqYVC8iyoAWgdSwrDRp\",\"FpBCzVPiSYuHVVlJJtmwdj\",\"FNYXr60eovDTzXum7h6Xy6\",\"hSVgdefTXRkh2iNVCmM2yt\",\"YgfX7Ot5Pv1QdXxjTw6C7r\",\"6tW2q6OftLQ6LTYDYllGj6\",\"o5puFf5ml9Ss6dbFTSAKWM\",\"KGdTtMrfzhqoxNGNt3xxLB\",\"9cmdsLgY0DstrSKAV4paRo\",\"D3rQKVV33MD6F27rDVfv05\",\"StUCv8SxJytecXNDJOggna\",\"cw4iHg8gxZPfQvs7WuS8qe\",\"drrr2D76HbM2rRZFuIl6Ri\",\"czl6eqdy2hmss0oSRwuXt3\",\"mBmbLK3gRHkiOTfo5DJGOJ\",\"XbB5BbvcnlOa5jDBIVCTv0\",\"DAKfbnxSRAphODqldjjdTn\",\"QEEkFkCIJbc3jO4kTs3XFc\",\"7m4g14HrzqthGcqbZrgbrf\",\"nwkxIgRXMhyXczy3ZDeuKU\",\"qyoNkyVtBweitVjdyFndXr\",\"UVUleXKyaNpsooIgXXFSgx\",\"3UZrqPmBl7VYRwx4lQIYCs\",\"yTIMyXJ63VXRKjvQwY4Ahj\",\"FYtu1R3ZHp3KApRFx5rpP1\",\"l5dEmvvv9TSiUXPWMyFEr4\",\"2r4PEXalgUMsl0ObbHMCC1\",\"VRpBnrMPTu8gc9cz6ccBC5\",\"iFuXOPQwpzep6kq0TrwqLs\",\"QuAZT0TkJEeTytooFpq209\",\"qyoDwmEklmvBMdonXC2JLu\",\"OlxNbDC133gWYlP2PY9Sd5\",\"vMAHvRio2shr1R2UOhPuTF\",\"gUZV0yJhUimqrNksYcBpiA\"],\"permissions\":null,\"props\":{\"title\":\"\"},\"meta\":{\"isPersonal\":true,\"isWorkbuddy\":false},\"version\":90,\"enabled\":true,\"createdBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"createdAt\":1796956994858,\"updatedBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"updatedAt\":1796956994858,\"table\":\"space\"}},\"nodePath\":[{\"role\":\"owner\",\"nodeId\":\"bQEp4jwO5HVT9fCTn3ORZj\",\"parentNodeId\":\"\",\"entryType\":\"web\",\"title\":\"index\",\"createdBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"editedBy\":\"1b5d50bd-7831-4215-8373-0dda7215ae8a\",\"createdAt\":1797340874702,\"editedAt\":1797340877243,\"updatedAt\":1797340877243,\"isRemoved\":false,\"props\":{\"kind\":\"web\",\"title\":[[\"index\"]]}}]}}}");</script><script data-office-template-ready>window.__mindxOfficeTemplateReady=!0,window.__mindxOfficeTemplateResolve&&window.__mindxOfficeTemplateResolve()</script></body></html>
