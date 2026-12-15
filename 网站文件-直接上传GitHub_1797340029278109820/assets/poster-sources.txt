@@ -1,0 +1,15 @@
+海报来源：The Movie Database (TMDB) 中文海报页，下载于2026-12-11。仅用于课程学习与非官方电影资料展示，版权归各影片权利人所有。
+01: https://image.tmdb.org/t/p/original/vly2q7cdE2pmR765Od7AkzViTW3.jpg
+02: https://image.tmdb.org/t/p/original/8VaytlbHZGxd1ZPKW4bKWrklZE0.jpg
+03: https://image.tmdb.org/t/p/original/tNjaHRnV0pMUQITdzkzGv2jGHyF.jpg
+04: https://image.tmdb.org/t/p/original/ybrgpyqybhlZqvhYtyepA2tsWzE.jpg
+05: https://image.tmdb.org/t/p/original/pau5eYnQ1wasi4k6ywUCE44FDZh.jpg
+06: https://image.tmdb.org/t/p/original/ftEgCKA6Um5V3r7UqbeeK41Npzv.jpg
+07: https://image.tmdb.org/t/p/original/9gYaDOQAhSXr7cEph6lxzsztGmB.jpg
+08: https://image.tmdb.org/t/p/original/o3qnlWkWc6ANtq98szmZhyz22RP.jpg
+09: https://image.tmdb.org/t/p/original/9LCQpgnvWjR37o4vVcLrh0OJJF2.jpg
+10: https://image.tmdb.org/t/p/original/K785l6QmXaulFqo8Judi65nHK8.jpg
+11: https://image.tmdb.org/t/p/original/2KQMmKP76xJs2aZyTQIJ1Xm2gny.jpg
+12: https://image.tmdb.org/t/p/original/5CQwamd3nlDkAvGAopJU4qvdHLm.jpg
+13: https://image.tmdb.org/t/p/original/zwe1swck6cL9inrkszkE53MwXPi.jpg
+14: https://image.tmdb.org/t/p/original/foxDAcbf95WKWbbMCKKs21so7N6.jpg
